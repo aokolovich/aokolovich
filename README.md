@@ -8,11 +8,11 @@ I design and build scalable software end to end.
 
 ### Product Building
 
-• 0-to-1 Product Execution
-• User Discovery & Validation
-• Rapid Prototyping & Iteration
-• End-to-End Feature Ownership
-• Product Analytics & Growth
+- 0-to-1 Product Execution
+- User Discovery & Validation
+- Rapid Prototyping & Iteration
+- End-to-End Feature Ownership
+- Product Analytics & Growth
 
 ### Platform Engineering
 
