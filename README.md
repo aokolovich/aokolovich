@@ -1,27 +1,77 @@
-# 👋 Hi, I'm Artemy Okolovich
+# Artemy Okolovich
 
-**Developer · Solution Architect**
+**Product Builder · Product Engineer · Solution Architect**
 
-I design and build scalable software end to end — from architecture decisions to production code. I care about clean APIs, maintainable codebases, and solutions that stand up to real traffic.
+I design and build scalable software end to end.
 
-## 🛠 Tech Stack
+## Engineering Focus
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+### Platform Engineering
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+- Internal developer platforms
+- Self-service infrastructure
+- Infrastructure as Code
+- CI/CD and GitOps
+- Reproducible environments and operations
 
-### Architecture & Tooling
-- Solution & system design, microservices, event-driven architectures
-- APIs (REST, GraphQL, gRPC)
-- Cloud-native development and containerization
-- CI/CD pipelines and DevOps practices
+### Data Platforms
 
-## 📫 Get in touch
+- Event-driven and streaming architectures
+- Data ingestion and processing
+- Analytics and AI infrastructure
+- Data access and governance
 
-- GitHub: [@aokolovich](https://github.com/aokolovich)
+### Security and Access Control
+
+- Identity and access management
+- Role-based access control
+- Policy as Code
+- Secrets and service identity management
+
+### Reliability and Operations
+
+- Observability and production readiness
+- Metrics, logs, traces, and alerting
+- Failure analysis and incident response
+- Operational automation
+- Capacity, scalability, and resilience
+- Safe and controlled change management
+
+## Technologies
+
+**Platforms and infrastructure**
+
+Kubernetes · Docker · Terraform · Ansible · GitLab CI/CD · GitOps
+
+**Identity and security**
+
+Keycloak · Active Directory · OAuth2/OIDC · RBAC · OPA · Policy as Code
+
+**Observability**
+
+Prometheus · Grafana · Loki · OpenTelemetry
+
+**Software engineering**
+
+Typescript · Python · Go · Java · SQL · REST APIs
+
+## How I Work
+
+I combine end-to-end product ownership with hands-on engineering.
+
+I validate key technical and product decisions through rapid prototyping, implementation, and real-world user feedback. To me, architecture isn't a separate documentation phase—it's a continuous process of shipping, measuring, and iterating in production.
+
+## Current Areas of Interest
+
+- AI Agent Development
+- AI for SDLC & Developer Productivity
+- LLM Evals & Production Reliability
+- AI-Native Product UX
+- Rapid Prototyping & End-to-End Delivery
+
+## Contact
+
+- **Website:** [okolovich.com](https://okolovich.com)
+- **Course:** [okolovich.ru](https://okolovich.ru)
+- **Email:** [a@okolovich.com](mailto:a@okolovich.com)
+- **LinkedIn:** [linkedin.com/in/aokolovich](https://www.linkedin.com/in/aokolovich/)
