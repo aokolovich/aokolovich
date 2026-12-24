@@ -6,6 +6,14 @@ I design and build scalable software end to end.
 
 ## Engineering Focus
 
+### Product Building
+
+• 0-to-1 Product Execution
+• User Discovery & Validation
+• Rapid Prototyping & Iteration
+• End-to-End Feature Ownership
+• Product Analytics & Growth
+
 ### Platform Engineering
 
 - Internal developer platforms
@@ -13,13 +21,6 @@ I design and build scalable software end to end.
 - Infrastructure as Code
 - CI/CD and GitOps
 - Reproducible environments and operations
-
-### Data Platforms
-
-- Event-driven and streaming architectures
-- Data ingestion and processing
-- Analytics and AI infrastructure
-- Data access and governance
 
 ### Security and Access Control
 
@@ -49,11 +50,11 @@ Keycloak · Active Directory · OAuth2/OIDC · RBAC · OPA · Policy as Code
 
 **Observability**
 
-Prometheus · Grafana · Loki · OpenTelemetry
+Prometheus · Grafana · Loki · OpenTelemetry · Sentry
 
 **Software engineering**
 
-Typescript · Python · Go · Java · SQL · REST APIs
+Typescript · Python · Go · Java · SQL · REST · MCP
 
 ## How I Work
 
